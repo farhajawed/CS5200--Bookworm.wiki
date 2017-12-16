@@ -1,8 +1,8 @@
 # _Welcome to the Bookworm Design wiki!_
-![Class Diagram For Bookworm](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Class-Diagram-CS-5200-Bookworm.png)
+![Class Diagram For Bookworm](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Class-Diagram-CS-5200-Bookworm.png)
 
 * Bookworm is a web-based application for buying and selling books.
-* A user needs to register to buy or sell books.
+* A user needs to register to buy or sell books.f
 * A username chosen at the time of registration is unique for that user.
 * A user with role 'BUYER' can only buy books.
 * A user with role 'SELLER' can only sell books.
