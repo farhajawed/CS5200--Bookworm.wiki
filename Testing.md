@@ -27,33 +27,33 @@
 
 7. _A domain object related to another domain object_:
 8. _An admin creates a user_:
- * Login as admin, using the username: admin and password: admin.![Admin Screen](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/AdminLoginScreen.png)
-* After login click on Add User link in the extreme right corner. ![Add User Button](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/AddUserButton.png)
-* You'll be redirected to a form for adding the user, (form has basic validations) after filling the form just click on Add User Button on the screen and the user is created.![Add User Form](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/AddUserForm.png)
-* The new user can be seen by going on search user and by either searching the user by firstname/username or by viewing all users.![Search User Screen](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/SearchUserScreen.png)
+ * Login as admin, using the username: admin and password: admin.![Admin Screen](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/AdminLoginScreen.png)
+* After login click on Add User link in the extreme right corner. ![Add User Button](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/AddUserButton.png)
+* You'll be redirected to a form for adding the user, (form has basic validations) after filling the form just click on Add User Button on the screen and the user is created.![Add User Form](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/AddUserForm.png)
+* The new user can be seen by going on search user and by either searching the user by firstname/username or by viewing all users.![Search User Screen](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/SearchUserScreen.png)
 9. _An admin lists all users_:
- * Login as admin, using the username: admin and password: admin.![Admin Screen](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/AdminLoginScreen.png)
-* After login click on Search User Link.![Search User Tab](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/SearchUser.png)
-* Now you can either search user (Search User) or view all the users (View All Users).![Search Screen Options to View User](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/SearchUserScreen.png)
+ * Login as admin, using the username: admin and password: admin.![Admin Screen](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/AdminLoginScreen.png)
+* After login click on Search User Link.![Search User Tab](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/SearchUser.png)
+* Now you can either search user (Search User) or view all the users (View All Users).![Search Screen Options to View User](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/SearchUserScreen.png)
 * For searching user by their first name or user name:
-   - Write the username / first name in the search box and  click on Search User to view the user with the given username/ first name.![Search User Alice](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/SearchUserAlice.png)![Results of search](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/searchUserAliceResult.png)
-* For viewing all the users, simply click on View All Users to populate the list of all users (except the logged in admin).![View All Users](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ViewAllUserButton.png)![View All User Results](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ViewAllUsersResult.png)
+   - Write the username / first name in the search box and  click on Search User to view the user with the given username/ first name.![Search User Alice](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/SearchUserAlice.png)![Results of search](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/searchUserAliceResult.png)
+* For viewing all the users, simply click on View All Users to populate the list of all users (except the logged in admin).![View All Users](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ViewAllUserButton.png)![View All User Results](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ViewAllUsersResult.png)
 10. _An admin edits/updates a particular user_:
-* Follow above mentioned steps to listing the user(s). ![View All User Results](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ViewAllUsersResult.png)
+* Follow above mentioned steps to listing the user(s). ![View All User Results](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ViewAllUsersResult.png)
 * Once the user(s) are listed, the following edits/updates can be made by the admin for a particular user. 
    - User Profile : Information that can be updated are either of the following : 
-     + Profile Picture, First Name, Last Name, Email, Phone Number, Primary Address.![Edit Profile Link](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/EditProfile.png)![Profile Edit Button](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ProfileScreen_EditButton.png)![Edit Profile Form](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/EditProfileForm.png)
-   - User Password![Change Password Button](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ProfileScreen_ChangePasswordButton.png)![Change password form](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ChangePasswordForm.png)
+     + Profile Picture, First Name, Last Name, Email, Phone Number, Primary Address.![Edit Profile Link](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/EditProfile.png)![Profile Edit Button](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ProfileScreen_EditButton.png)![Edit Profile Form](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/EditProfileForm.png)
+   - User Password![Change Password Button](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ProfileScreen_ChangePasswordButton.png)![Change password form](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ChangePasswordForm.png)
    - Remove or update quantity of a book in cart/wishlist.
      + For Cart: 
-![Cart Link](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/EditCart.png)![Alice's Cart](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/Alice'sCart.png)![Update Book Quantity](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/Alice'sCartQuantityUpdate.png)![After Update Cart](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/UpdatedAlice'sCartResult.png)
+![Cart Link](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/EditCart.png)![Alice's Cart](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/Alice'sCart.png)![Update Book Quantity](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/Alice'sCartQuantityUpdate.png)![After Update Cart](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/UpdatedAlice'sCartResult.png)
     + For Wishlist : 
-![Wishlist](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/EditWishList.png)![Charlie's Wishlist](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/Charlie'sWishList.png)
-   - Enable/disable user account.![Enable/Disable User](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/EnableDisable.png)
+![Wishlist](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/EditWishList.png)![Charlie's Wishlist](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/Charlie'sWishList.png)
+   - Enable/disable user account.![Enable/Disable User](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/EnableDisable.png)
 11. _An admin removes a user_:
-* Follow above mentioned steps to listing the user(s). ![View All User Results](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ViewAllUsersResult.png)
+* Follow above mentioned steps to listing the user(s). ![View All User Results](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ViewAllUsersResult.png)
 * Once the user(s) are listed, only the inactive users can be deleted. 
    - Trying to delete active user Charlie : 
-![Delete user](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/DeleteUserQuestion.png)![Active User](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/ActiveUser.png)
+![Delete user](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/DeleteUserQuestion.png)![Active User](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/ActiveUser.png)
    - Trying to delete inactive user Alice : 
-![Delete user](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/DeleteUserQuestion.png)![Inactive User](https://github.com/farha-neu/cs5200-fall-2017-project-bookstore/blob/master/Images/InactiveUser.png)
+![Delete user](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/DeleteUserQuestion.png)![Inactive User](https://github.ccs.neu.edu/farha/cs5200-fall-2017/blob/master/Images/InactiveUser.png)
